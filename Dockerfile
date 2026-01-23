@@ -20,7 +20,7 @@ RUN mkdir build && cd build && \
     cmake -DBUILD_CONFIG=xtrabackup_release -DDOWNLOAD_BOOST=1 -DWITH_BOOST=/src/boost .. && \
     make xbcloud -j$(nproc)
 
-FROM percona/percona-xtrabackup:8.4.0-4
+FROM percona/percona-xtrabackup:8.4.0-5
 
 # Copy only the custom xbcloud binary
 COPY --from=builder /src/build/bin/xbcloud /usr/bin/xbcloud
