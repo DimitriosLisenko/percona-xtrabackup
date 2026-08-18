@@ -1,5 +1,5 @@
 1. Go to https://github.com/percona/percona-xtrabackup/tags and find the latest 8.0.x and 8.4.x tags. For example, at the time of writing, they are percona-xtrabackup-8.4.0-6 and percona-xtrabackup-8.0.35-36.
-2. Check out those tags one at a time.
+2. Check out those tags one at a time, and the check each out to a branch, e.g. `git checkout -b feature/cloud66-8.4.0-6`.
 3. Cherry pick the following commits: 7f4576ad657caec8f00651ca2ccd7d31c9998667 and d226f965891b16c0b17c962e05f11a7c633a0807.
 4. Use AI to make sure there's no new places that need editing. It can review the cherry picked commits above. The intention is to skip any S3 bucket checks.
 5. Build and push the image with the following commands:
